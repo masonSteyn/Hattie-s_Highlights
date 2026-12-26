@@ -622,7 +622,7 @@
   "settings": {
     "availability": {
       "enabled": true,
-      "text": "CO Booking This Fall"
+      "text": "Booking Open!"
     },
     "schedulingUrl": "https://calendly.com/hatmcollins",
     "business": {
